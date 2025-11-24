@@ -1,0 +1,9 @@
+flask
+librosa
+mediapipe
+numpy
+opencv-python
+pandas
+spotipy
+tensorflow
+streamlit
